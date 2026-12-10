@@ -1317,7 +1317,7 @@ body::after {
 .research-card-categories { color: var(--accent); font: 14px var(--font-mono); margin-top: 18px; letter-spacing: .5px; line-height: 1.5; }
 .research-card-tags { display: flex; flex-wrap: wrap; gap: 12px; font: 11px var(--font-mono); color: var(--ink-2); margin-top: 10px; }
 .research-card-media { width: 100%; aspect-ratio: auto; overflow: hidden; border: 1px solid var(--rule-2); background: var(--bg-2); }
-.research-card-cover { display: block; width: 100%; height: auto; object-fit: contain; object-position: center; }
+.research-card-cover { display: block; width: auto; height: auto; max-width: 100%; max-height: 240px; margin: 0 auto; }
 .research-card-arrow { color: var(--accent); text-align: right; }
 .research-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; margin-bottom: 24px; }
 .research-filter { display: flex; flex-direction: column; gap: 8px; flex: 0 1 200px; min-width: 0; max-width: 100%; }
@@ -1326,7 +1326,7 @@ body::after {
 .research-filter select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .research-results { color: var(--ink-2); font: 11px var(--font-mono); margin-bottom: 20px; }
 .article-taxonomy { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-.article-cover { display: block; width: auto; height: auto; max-width: 100%; max-height: 540px; margin: 36px auto 0; border: 0; }
+.article-cover { display: block; width: auto; height: auto; max-width: 100%; max-height: 420px; margin: 36px auto 0; border: 0; }
 .video-embed { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule-2); margin: 32px 0; }
 @media (max-width: 720px) {
   .research-card { grid-template-columns: minmax(0, 1fr) 120px; gap: 16px; padding: 24px 0; }
@@ -1368,7 +1368,7 @@ body::after {
 .share-link:hover, .share-link[data-copied] { color: var(--accent); border-color: var(--accent); }
 .article-copy-status { min-height: 20px; margin-top: 12px; color: var(--ink-2); font: 11px var(--font-mono); }
 .further-reading { margin-top: 40px; }
-.further-reading h2 { font: 400 40px var(--font-display); margin: 12px 0 24px; }
+.further-reading h2 { font: 400 28px var(--font-display); margin: 12px 0 20px; }
 .further-reading-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .further-reading-grid .research-card { grid-template-columns: minmax(0, 1fr); align-content: start; align-items: start; padding: 20px; border: 1px solid var(--rule-2); gap: 20px; }
 .further-reading-grid .research-card-cover { grid-row: 1; margin: 0; }
@@ -1653,12 +1653,14 @@ body:has(.post-search[open]) { overflow: hidden; }
 .research-card[data-with-cover] { grid-template-columns: minmax(0, 1fr) 320px; align-items: center; gap: 24px; padding: 24px 0; margin: 0; border: 0; border-top: 1px solid var(--rule-2); background: transparent; overflow: visible; }
 .research-card[data-with-cover]:last-child { border-bottom: 1px solid var(--rule-2); }
 .research-card[data-with-cover] .research-card-body { grid-column: 1; grid-row: 1; min-width: 0; padding: 0; }
-.research-card[data-with-cover] .research-card-media { grid-column: 2; grid-row: 1; width: 100%; margin: 0; border: 1px solid var(--rule-2); aspect-ratio: auto; background: transparent; }
-.research-card[data-with-cover] .research-card-cover { display: block; position: static; width: 100%; height: auto; max-height: none; object-fit: contain; }
+.research-card[data-with-cover] .research-card-media { grid-column: 2; grid-row: 1; width: 100%; margin: 0; border: 0; aspect-ratio: auto; background: transparent; display: flex; justify-content: center; align-items: center; }
+.research-card[data-with-cover] .research-card-cover { border: 1px solid var(--rule-2); }
+.research-card[data-with-cover] .research-card-cover { display: block; position: static; width: auto; height: auto; max-width: 100%; max-height: 240px; margin: 0 auto; }
 .research-card[data-with-cover]:hover, .research-card[data-with-cover]:focus-visible { padding-left: 20px; }
 @media (max-width: 720px) {
   .research-card[data-with-cover] { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0; margin-bottom: 24px; border: 1px solid var(--rule-2); overflow: hidden; background: var(--bg-2); }
   .research-card[data-with-cover] .research-card-media { grid-column: 1; grid-row: 1; margin: 0; border: 0; border-bottom: 1px solid var(--rule-2); }
+  .research-card[data-with-cover] .research-card-cover { border: 0; }
   .research-card[data-with-cover] .research-card-body { grid-column: 1; grid-row: 2; padding: 22px; }
   .research-card[data-with-cover] h3 { font-size: 23px; line-height: 1.2; }
   .research-card[data-with-cover] p { font-size: 14px; line-height: 1.7; }
@@ -1694,3 +1696,22 @@ body:has(.post-search[open]) { overflow: hidden; }
 .article-author strong { font-weight: 600; }
 .article-rights a { color: var(--ink); text-underline-offset: 4px; }
 .article-rights a:hover, .article-rights a:focus-visible { color: var(--accent); text-decoration: underline; }
+
+/* Smooth card hover: slide only the text with a transform (no layout reflow),
+   keep the cover still and just highlight its border. */
+.research-card:hover, .research-card:focus-visible,
+.research-card[data-with-cover]:hover, .research-card[data-with-cover]:focus-visible { padding-left: 0; }
+.research-card-body { transition: transform .45s var(--ease); will-change: transform; }
+.research-card:hover .research-card-body, .research-card:focus-visible .research-card-body { transform: translateX(12px); }
+.research-card[data-with-cover] .research-card-cover { transition: border-color .3s var(--ease); }
+.research-card[data-with-cover]:hover .research-card-cover, .research-card[data-with-cover]:focus-visible .research-card-cover { border-color: var(--accent); }
+.research-list .research-card[data-with-cover]:hover .research-card-cover, .research-list .research-card[data-with-cover]:focus-visible .research-card-cover { border-color: var(--rule-2); }
+.further-reading-grid .research-card:hover .research-card-body,
+.further-reading-grid .research-card:focus-visible .research-card-body { transform: none; }
+@media (max-width: 720px) {
+  .research-card:hover .research-card-body, .research-card:focus-visible .research-card-body { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .research-card-body, .research-card[data-with-cover] .research-card-cover { transition: none; }
+  .research-card:hover .research-card-body, .research-card:focus-visible .research-card-body { transform: none; }
+}

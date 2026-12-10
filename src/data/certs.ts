@@ -12,9 +12,9 @@ export interface Cert {
 // Verification links copied from JuanBelin's existing personal card.
 // Leave the year blank where the original site does not state an award date.
 export const certs: Cert[] = [
-    { year: '2027', name: 'CRTO', issuer: 'Zero-Point Security',
-    issuerUrl: 'https://www.zeropointsecurity.co.uk/', kind: 'training',
-    status: { label: 'In progress', variant: 'progress' } },
+  { year: '2026', name: 'CRTO', issuer: 'Zero-Point Security',
+    issuerUrl: 'https://www.zeropointsecurity.co.uk/',
+    verify: { label: 'verify ↗', url: 'https://certs.zeropointsecurity.co.uk/e47f1ea7-7df0-4356-b731-d173e8719e75#acc.sWjNQdCw' } },
   { year: '2026', name: 'CPTS', issuer: 'Hack The Box',
     issuerUrl: 'https://www.hackthebox.com/',
     verify: { label: 'verify ↗', url: 'https://profile.hackthebox.com/profile/019c4726-d2f8-703d-9c6f-acde75c1ee63/certificate/HTBCERT-6C0CEF7D19' } },
