@@ -24,7 +24,7 @@ export const certs: Cert[] = [
   { year: '2026', name: 'CRTA', issuer: 'CyberWarFare Labs',
     issuerUrl: 'https://cyberwarfare.live/',
     verify: { label: 'verify ↗', url: 'https://labs.cyberwarfare.live/credential/achievement/69985f72398414f740f6a1ed' } },
-  { year: '2026', name: 'eJPTv2', issuer: 'INE / eLearnSecurity',
+  { year: '2025', name: 'eJPTv2', issuer: 'INE / eLearnSecurity',
     issuerUrl: 'https://ine.com/',
     verify: { label: 'verify ↗', url: 'https://certs.ine.com/ce3019f9-f225-4853-a8a4-adefde4f89b3#acc.Y1KBVmMj' } },
   { year: '2025', name: 'Cybersecurity Master',
