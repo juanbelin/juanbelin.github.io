@@ -20,7 +20,7 @@ export const site = {
   photo: '/images/profile.png',
   stats: [
     { num: '+120', lbl: 'Machines<br>compromised' },
-    { num: '04', lbl: 'Industry-recognized<br>certifications' },
+    { num: '05', lbl: 'Industry-recognized<br>certifications' },
     { num: '+1', lbl: 'Years working<br>in cybersecurity' },
     { num: '+3', lbl: 'Years<br>building' },
   ],
