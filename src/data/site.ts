@@ -25,10 +25,10 @@ export const site = {
     { num: '+3', lbl: 'Years<br>building' },
   ],
   ticker: [
-    'HTB CPTS', 'HTB CWES', 'CRTA', 'eJPTv2',
+    'HTB CPTS', 'CRTO', 'HTB CWES', 'CRTA', 'eJPTv2',
     'Penetration Testing', 'Red Team', 'Active Directory',
     'Web Security', 'AV Evasion',
-    'Tool Development', 'CTF Player', 'Linux',
+    'Tool Development', 'CTF Player', 'Adversy Simulation',
   ],
 };
 
