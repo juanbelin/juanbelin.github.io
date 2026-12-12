@@ -12,7 +12,7 @@ export const site = {
   // Add your email when ready.
   email: '',
   socials: {
-    linkedin: { label: 'LinkedIn', value: 'Juan Belinchón', url: 'https://www.linkedin.com/in/juan-belinch%C3%B3n-47a735244/' },
+    linkedin: { label: 'LinkedIn', value: 'Juan Belinchón', url: 'https://www.linkedin.com/in/juanbelin' },
     github: { label: 'GitHub', value: 'juanbelin', url: 'https://github.com/juanbelin' },
     discord: { label: 'Discord', value: '@JuanBelin', url: 'https://discord.com/users/751431109224431716' },
     hackthebox: { label: 'Hack The Box', value: '@JuanBelin', url: 'https://profile.hackthebox.com/profile/019c4726-d2f8-703d-9c6f-acde75c1ee63' },
