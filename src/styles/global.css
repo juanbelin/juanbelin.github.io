@@ -1738,4 +1738,6 @@ body:has(.post-search[open]) { overflow: hidden; }
 .btn-icon { display: inline-block; flex-shrink: 0; transition: transform .3s var(--ease); }
 .btn:hover .btn-icon-book, .btn:focus-visible .btn-icon-book { transform: rotate(-8deg) scale(1.12); }
 .btn:hover .btn-icon-plane, .btn:focus-visible .btn-icon-plane { transform: translate(3px, -3px); }
+.btn:hover .btn-icon-envelope, .btn:focus-visible .btn-icon-envelope { transform: translateY(-3px) rotate(-6deg); }
+.btn:hover .btn-icon-user, .btn:focus-visible .btn-icon-user { transform: scale(1.18); }
 @media (prefers-reduced-motion: reduce) { .btn-icon { transition: none; } .btn:hover .btn-icon, .btn:focus-visible .btn-icon { transform: none; } }
