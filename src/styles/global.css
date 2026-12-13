@@ -1733,3 +1733,9 @@ body:has(.post-search[open]) { overflow: hidden; }
 .update-notice-close:hover, .update-notice-close:focus-visible { color: var(--ink); }
 @keyframes update-notice-in { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
 @media (prefers-reduced-motion: reduce) { .update-notice:not([hidden]) { animation: none; } }
+
+/* Hero "Navigate" buttons: Font Awesome icons instead of arrows. */
+.btn-icon { display: inline-block; flex-shrink: 0; transition: transform .3s var(--ease); }
+.btn:hover .btn-icon-book, .btn:focus-visible .btn-icon-book { transform: rotate(-8deg) scale(1.12); }
+.btn:hover .btn-icon-plane, .btn:focus-visible .btn-icon-plane { transform: translate(3px, -3px); }
+@media (prefers-reduced-motion: reduce) { .btn-icon { transition: none; } .btn:hover .btn-icon, .btn:focus-visible .btn-icon { transform: none; } }

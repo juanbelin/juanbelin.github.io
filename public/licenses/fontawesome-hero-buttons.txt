@@ -1,0 +1,7 @@
+Font Awesome Free book-open and paper-plane icons (Classic Solid)
+Copyright Fonticons, Inc.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://fontawesome.com/license/free
+https://fontawesome.com/icons/book-open?s=solid
+https://fontawesome.com/icons/paper-plane?s=solid
+The icons are embedded as SVG in src/pages/index.astro (homepage Navigate buttons).
