@@ -8,7 +8,7 @@ tags:
   - dns
   - subdomain_enumeration
 image: /assets/img/Anexos/Logo.png
-pin: true
+pin: false
 legacySlug: Hit-The-DNS
 ---
 
