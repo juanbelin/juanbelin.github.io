@@ -1715,3 +1715,21 @@ body:has(.post-search[open]) { overflow: hidden; }
   .research-card-body, .research-card[data-with-cover] .research-card-cover { transition: none; }
   .research-card:hover .research-card-body, .research-card:focus-visible .research-card-body { transform: none; }
 }
+
+/* "New update" notice, shown when a newer build has been deployed. */
+.update-notice:not([hidden]) {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); z-index: 120;
+  display: flex; align-items: center; gap: 14px; max-width: calc(100% - 32px);
+  padding: 10px 10px 10px 18px; transform: translateX(-50%);
+  background: var(--bg-2); border: 1px solid var(--accent); color: var(--ink);
+  font: 12px var(--font-mono); letter-spacing: .5px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .35);
+  animation: update-notice-in .45s var(--ease);
+}
+.update-notice-reload { padding: 8px 14px; border: 0; background: var(--accent); color: var(--bg); font: 600 12px var(--font-mono); letter-spacing: .5px; text-transform: uppercase; cursor: pointer; }
+.update-notice-reload:hover, .update-notice-reload:focus-visible { filter: brightness(1.1); }
+.update-notice-reload:disabled { opacity: .6; cursor: progress; }
+.update-notice-close { width: 28px; height: 28px; border: 0; background: transparent; color: var(--ink-2); font-size: 18px; line-height: 1; cursor: pointer; }
+.update-notice-close:hover, .update-notice-close:focus-visible { color: var(--ink); }
+@keyframes update-notice-in { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .update-notice:not([hidden]) { animation: none; } }

@@ -3,6 +3,7 @@ import '@/styles/global.css';
 import { site } from '@/data/site';
 import TopBar from '@/components/TopBar.astro';
 import BackToTop from '@/components/BackToTop.astro';
+import UpdateNotice from '@/components/UpdateNotice.astro';
 import Footer from '@/components/Footer.astro';
 
 interface Props {
@@ -70,6 +71,7 @@ const ogImage = new URL(socialImage?.src ?? image, Astro.site);
   <slot />
   <Footer />
   <BackToTop />
+  <UpdateNotice />
 
   <script>
     import { observeReveals } from '@/scripts/reveal';
