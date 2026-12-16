@@ -1,0 +1,35 @@
+---
+import LegalPage from '@/components/LegalPage.astro';
+import { site } from '@/data/site';
+---
+<LegalPage title="Terms" description="Terms of use for the website of Juan Belinchón: content, licensing, responsibilities and limits." path="/terms/" updated="16 December 2026">
+  <p>By using this website, you agree to these terms. If you do not agree, please stop using the site.</p>
+
+  <h2>What the site is</h2>
+  <p>This is a personal website by {site.name}. It presents my profile, certifications, projects, tools, cheatsheets, reports and technical write-ups. It is published for information and education.</p>
+
+  <h2>Use of the security content</h2>
+  <ul>
+    <li>Write-ups, cheatsheets and tools describe techniques for learning, research and <strong>authorised</strong> security testing only.</li>
+    <li>You are responsible for making sure any use of this material is lawful and that you have permission to test any system you apply it to.</li>
+    <li>Do not use this site or its content to attack, disrupt or gain unauthorised access to any system, including this website and its hosting.</li>
+  </ul>
+
+  <h2>No warranty</h2>
+  <p>The content is provided “as is”, without warranties of any kind. I do my best to keep it accurate, but I do not guarantee that it is complete, current or fit for any particular purpose. Tools and techniques should be tested in a safe environment before use.</p>
+
+  <h2>Limitation of liability</h2>
+  <p>To the extent permitted by law, {site.name} is not liable for any loss or damage arising from the use of, or inability to use, this website or its content.</p>
+
+  <h2>Intellectual property</h2>
+  <p>The text, design, images and original code of this site are protected. You may quote short passages and link to the site, provided you credit the author and link to the original page. Reproducing whole articles or images without permission is not allowed. Trademarks, logos and certification names (such as Hack The Box, Zero-Point Security or INE) belong to their respective owners, and their use here does not imply any affiliation or endorsement.</p>
+
+  <h2>Third-party links</h2>
+  <p>The site links to external websites that I do not control. I am not responsible for their content or practices.</p>
+
+  <h2>Governing law</h2>
+  <p>These terms are governed by Spanish law. Any dispute will be submitted to the competent courts of Madrid, Spain, unless mandatory consumer law gives you the right to choose another court.</p>
+
+  <h2>Changes</h2>
+  <p>These terms may change. The date at the top shows when they were last updated. Continued use of the site after a change means you accept the updated terms.</p>
+</LegalPage>

@@ -18,6 +18,19 @@ const projects = (await getCollection('projects', ({ data }) => !data.draft))
 
 ---
 <BaseLayout path="/">
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': 'https://juanbelin.github.io/#person',
+    name: site.name,
+    url: 'https://juanbelin.github.io/',
+    image: 'https://juanbelin.github.io/images/profile.png',
+    jobTitle: 'Offensive Security Specialist',
+    description: site.description,
+    homeLocation: { '@type': 'Place', name: 'Madrid, Spain' },
+    knowsAbout: ['Penetration testing', 'Red teaming', 'Active Directory', 'Offensive security', 'CTF'],
+    sameAs: [site.socials.linkedin.url, site.socials.github.url, site.socials.hackthebox.url],
+  })} />
 
   <section class="hero">
     <div class="container">

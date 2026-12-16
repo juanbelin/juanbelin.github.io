@@ -1685,7 +1685,7 @@ body:has(.post-search[open]) { overflow: hidden; }
 .article-meta .reading-time[data-word-count]:hover::after, .article-meta .reading-time[data-word-count]:focus-visible::after { display: block; }
 .back-to-top { display: none; }
 @media (min-width: 1101px) and (hover: hover) and (pointer: fine) {
-  .back-to-top:not([hidden]) { display: inline-flex; align-items: center; justify-content: center; position: fixed; right: 64px; bottom: 80px; width: 38px; height: 38px; padding: 0; border: 1px solid var(--rule-2); border-radius: 50%; background: var(--bg-2); color: var(--ink-2); cursor: pointer; z-index: 80; }
+  .back-to-top:not([hidden]) { display: inline-flex; align-items: center; justify-content: center; position: fixed; right: 24px; bottom: 80px; width: 38px; height: 38px; padding: 0; border: 1px solid var(--rule-2); border-radius: 50%; background: var(--bg-2); color: var(--ink-2); cursor: pointer; z-index: 80; }
   body:has(.article-shell) .back-to-top { right: 618px; }
   .back-to-top:hover, .back-to-top:focus-visible { color: var(--accent); border-color: var(--accent); }
   .back-to-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -1746,3 +1746,9 @@ body:has(.post-search[open]) { overflow: hidden; }
 .btn:hover .btn-icon-envelope, .btn:focus-visible .btn-icon-envelope { transform: translateY(-3px) rotate(-6deg); }
 .btn:hover .btn-icon-user, .btn:focus-visible .btn-icon-user { transform: scale(1.18); }
 @media (prefers-reduced-motion: reduce) { .btn-icon { transition: none; } .btn:hover .btn-icon, .btn:focus-visible .btn-icon { transform: none; } }
+
+/* Legal links in the footer, on the same line as the location. */
+.footer-legal { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin-left: 16px; }
+.footer-legal a { color: var(--ink-3); transition: color .2s var(--ease); }
+.footer-legal a:hover, .footer-legal a:focus-visible { color: var(--accent); }
+@media (max-width: 720px) { .footer-legal { justify-content: flex-start; margin-left: 0; margin-top: 8px; } }

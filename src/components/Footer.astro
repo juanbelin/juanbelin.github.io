@@ -6,6 +6,13 @@ import { site } from '@/data/site';
   <div class="footer-inner">
     <span>© {site.year} <a href={site.socials.github.url} target="_blank" rel="noopener noreferrer">{site.name}</a></span>
     <span class="center"><LastArticle /></span>
-    <span class="right">{site.location}</span>
+    <span class="right">
+      {site.location}
+      <nav class="footer-legal" aria-label="Legal">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/bots/">Bots &amp; automated access</a>
+      </nav>
+    </span>
   </div>
 </footer>

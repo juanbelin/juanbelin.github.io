@@ -1,0 +1,26 @@
+---
+import LegalPage from '@/components/LegalPage.astro';
+import { site } from '@/data/site';
+---
+<LegalPage title="Bots & Automated Access" description="Rules for automated access to this website, search engines, AI crawlers and scraping." path="/bots/" updated="16 December 2026">
+  <p>This page sets out how {site.name}’s website may be accessed by automated systems: search engines, AI crawlers, monitoring tools and scrapers.</p>
+
+  <h2>Search engines</h2>
+  <p>Search engines are welcome to index the site. The sitemap is published at <a href="/sitemap.xml">/sitemap.xml</a> and the crawling rules are in <a href="/robots.txt">/robots.txt</a>.</p>
+
+  <h2>AI training and crawlers</h2>
+  <p>I do not consent to this website’s content being used to train artificial intelligence models or to build datasets. The AI crawlers listed in <a href="/robots.txt">robots.txt</a> are asked not to access the site. Respecting that request is up to each operator.</p>
+
+  <h2>Scraping and reuse</h2>
+  <ul>
+    <li>Do not copy whole articles, images or code into other sites or products.</li>
+    <li>Quoting short passages with attribution and a link back to the original page is fine.</li>
+    <li>Do not present my content as your own, or as an official source of my views or affiliations.</li>
+  </ul>
+
+  <h2>Rate limits</h2>
+  <p>Keep automated requests to a reasonable rate. Crawlers that send large numbers of requests in a short time may be blocked by the hosting provider (GitHub Pages) or by an intermediary.</p>
+
+  <h2>Changes</h2>
+  <p>This policy may be updated. The date at the top shows the most recent change.</p>
+</LegalPage>

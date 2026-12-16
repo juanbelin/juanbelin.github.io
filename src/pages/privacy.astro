@@ -1,0 +1,40 @@
+---
+import LegalPage from '@/components/LegalPage.astro';
+import { site } from '@/data/site';
+---
+<LegalPage title="Privacy" description="How this website handles your data: no analytics, no cookies, no tracking." path="/privacy/" updated="16 December 2026">
+  <p>This page explains what happens to information when you visit {site.name}’s website. The short version: this site does not collect your personal data through its own pages, and it does not use analytics, advertising or tracking cookies.</p>
+
+  <h2>Who runs this website</h2>
+  <p>The website is personal and operated by {site.name}, based in {site.location.replace(' · ', ', ')}.</p>
+
+  <h2>Data this site does not collect</h2>
+  <ul>
+    <li>There are no contact forms, sign-ups, comments or accounts.</li>
+    <li>No analytics or statistics tools are installed.</li>
+    <li>The site sets no cookies of its own and does not use advertising networks.</li>
+    <li>Search on the site runs in your browser and nothing you type is sent anywhere.</li>
+  </ul>
+
+  <h2>Hosting and server logs</h2>
+  <p>The site is hosted by GitHub Pages. GitHub may keep standard server logs (such as your IP address, browser type and the pages requested) as part of providing the service. Those logs are controlled by GitHub under its own privacy statement, not by this site.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li><strong>Google Fonts:</strong> the typefaces are loaded from Google’s servers, so Google can see your IP address when the page loads. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy</a>.</li>
+    <li><strong>Embedded videos:</strong> some write-ups include YouTube videos. Playing them loads YouTube, which may set its own cookies. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy</a>.</li>
+    <li><strong>External links:</strong> links to LinkedIn, GitHub, Hack The Box and other sites lead to services with their own privacy practices.</li>
+  </ul>
+
+  <h2>Legal basis</h2>
+  <p>Because this site does not collect personal data itself, there is no processing based on consent or on a contract. Any data processed by hosting and third-party services is covered by their own privacy policies.</p>
+
+  <h2>Your rights</h2>
+  <p>If you are in the European Economic Area, you have rights over your personal data, including access, rectification, erasure, restriction, objection and portability, and the right to lodge a complaint with your national data protection authority (in Spain, the <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">AEPD</a>). To make a request, send a message through my <a href={site.socials.linkedin.url} target="_blank" rel="noopener noreferrer">LinkedIn profile</a>.</p>
+
+  <h2>Children</h2>
+  <p>The content of this website is aimed at adults with an interest in cybersecurity. It is not directed at children.</p>
+
+  <h2>Changes to this page</h2>
+  <p>This page may be updated from time to time. The date at the top shows when it last changed.</p>
+</LegalPage>

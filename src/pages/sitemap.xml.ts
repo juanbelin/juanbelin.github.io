@@ -16,6 +16,7 @@ export const GET: APIRoute = async ({ site }) => {
   const paths = [
     '/', '/profile/', '/experience/', '/certs/', '/contact/',
     '/research/', '/projects/', '/cheatsheets/', '/reports/',
+    '/privacy/', '/terms/', '/bots/',
     ...research.map(entry => `/research/${entry.id}/`),
     ...projects.map(entry => `/projects/${entry.id}/`),
     ...cheatsheets.map(entry => `/cheatsheets/${entry.id}/`),

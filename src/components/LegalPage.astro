@@ -1,0 +1,37 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  updated: string;
+}
+const { title, description, path, updated } = Astro.props;
+---
+<BaseLayout path={path} title={title} description={description}>
+  <main class="container legal">
+    <div class="legal-content rv">
+      <p class="band-label">Legal / {site.name}</p>
+      <h1>{title}</h1>
+      <p class="legal-updated">Last updated: {updated}</p>
+      <div class="prose legal-body">
+        <slot />
+      </div>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .legal { padding-top: 144px; padding-bottom: 88px; }
+  .legal-content { max-width: 760px; }
+  h1 { margin: 16px 0 12px; font: 400 clamp(40px, 6vw, 64px)/1.05 var(--font-display); text-transform: uppercase; }
+  .legal-updated { color: var(--ink-3); font: 11px var(--font-mono); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 40px; }
+  .legal-body :global(h2) { font-size: 26px; margin-top: 2.2em; }
+  .legal-body :global(p), .legal-body :global(li) { color: var(--ink-2); font-size: 15.5px; line-height: 1.75; }
+  .legal-body :global(ul) { padding-left: 1.2em; margin: .6em 0 1em; }
+  .legal-body :global(li) { margin-bottom: .4em; }
+  .legal-body :global(a) { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .legal-body :global(a:hover) { color: var(--accent); }
+</style>
