@@ -12,7 +12,7 @@ legacySlug: CPTS-Review
 ---
 
 ## Español
-**En este post me gustaría estar hablando de la ya famosa CPTS de HackTheBox. Seré breve y conciso**.
+**En este post me gustaría estar hablando de la ya famosa CPTS (Certified Penetration Testing Specialist) de HackTheBox. Seré breve y conciso**.
 
 ![](/assets/img/Anexos/CPTS%20POST.jpg)
 
