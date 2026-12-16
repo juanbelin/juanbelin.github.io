@@ -1108,6 +1108,7 @@ body::after {
   .stat:nth-child(2n) { border-right: 0; }
   .stat:nth-child(n + 3) { border-top: 1px solid var(--rule); }
   .stat:last-child { grid-column: 1 / -1; border-right: 0; }
+  .stat:last-child { align-items: center; text-align: center; }
   .stat .lbl { font-size: 10px; letter-spacing: 1px; }
   .stat { padding: 28px 16px; }
   .stat:not(:first-child) { padding-left: 16px; }
