@@ -19,11 +19,13 @@ export const site = {
   },
   photo: '/images/profile.png',
   stats: [
-    { num: '+120', lbl: 'Machines<br>compromised' },
-    { num: '05', lbl: 'Industry-recognized<br>certifications' },
-    { num: '+1', lbl: 'Years working<br>in cybersecurity' },
-    { num: '+3', lbl: 'Years<br>building' },
+    { value: 120, plus: true, lbl: 'Machines<br>compromised' },
+    { value: 5, plus: false, lbl: 'Industry-recognized<br>certifications' },
+    { value: 1, plus: true, lbl: 'Years working<br>in cybersecurity' },
+    { value: 3, plus: true, lbl: 'Years<br>building' },
+    { value: 2000, plus: true, lbl: 'Credentials<br>compromised via<br>phishing (legally)' },
   ],
+
   ticker: [
     'HTB CPTS', 'CRTO', 'HTB CWES', 'CRTA', 'eJPTv2',
     'Penetration Testing', 'Red Team', 'Active Directory',

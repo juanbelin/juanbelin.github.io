@@ -73,12 +73,41 @@ const projects = (await getCollection('projects', ({ data }) => !data.draft))
     <div class="stats-inner">
       {site.stats.map(s => (
         <div class="stat">
-          <span class="num">{s.num}</span>
+          <span class="num"><span class="count" data-count={s.value}>{s.value}</span>{s.plus && <span class="plus">+</span>}</span>
           <span class="lbl" set:html={s.lbl} />
         </div>
       ))}
     </div>
   </div>
+
+  <script>
+    // Counts each stat up to its value once it scrolls into view. Skips the animation
+    // for users who prefer reduced motion; the static value stays in the HTML.
+    const counters = document.querySelectorAll<HTMLElement>('[data-count]');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const run = (el: HTMLElement) => {
+      const target = Number(el.dataset.count);
+      if (reduce || !target) return;
+      const start = performance.now();
+      const duration = 1400;
+      const step = (now: number) => {
+        const t = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = String(Math.round(target * eased));
+        if (t < 1) requestAnimationFrame(step);
+      };
+      el.textContent = '0';
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        run(entry.target as HTMLElement);
+        io.unobserve(entry.target);
+      }
+    }, { threshold: 0.6 });
+    counters.forEach(el => io.observe(el));
+  </script>
 
   <Ticker />
 
